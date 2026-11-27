@@ -2,6 +2,8 @@
 
 > **Run Your Hardware Business. Not Your Paperwork.**  
 > **One Platform. Complete Business Control.**
+>
+> ## ![Harware Management dashboard preview](./assets/Hardware%20Management%20System%20GitHub%20Banner.png)
 
 A business management platform concept for hardware shops, building-material suppliers, wholesalers, retailers and distributors. The website presents a unified way to manage sales, inventory, purchasing, suppliers, customers and business performance.
 
@@ -15,12 +17,11 @@ The Hardware Management System is designed around the day-to-day needs of hardwa
 
 ## Project links and preview
 
+- **Demo Preview Link:** [Hardware Management System Landing Page on GitHub](https://pauldeveloper73.github.io/Hardware-Management-System-Landing-Page/)
+- **Home Page:** [Hardware Management System Landing Page on GitHub](./assets/Hardware%20Management%20System%20Landing%20Page.png)
 - **Source repository:** [Hardware Management System on GitHub](https://github.com/PaulDeveloper73/hardware-app-pro)
-- **Dashboard preview:** [View the dashboard image](https://github.com/PaulDeveloper73/hardware-app-pro/blob/main/assets/images/hardware-banner_.jpg)
-- **Direct dashboard image:** [Open the preview image](https://github.com/PaulDeveloper73/hardware-app-pro/raw/main/assets/images/hardware-banner_.jpg)
+- **Dashboard preview:** [View the dashboard image](assets/dashboard.png)
 - **Developer portfolio:** [Kisakye Paul — Portfolio](https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/)
-
-[![Hardware Management dashboard preview](https://github.com/PaulDeveloper73/hardware-app-pro/raw/main/assets/images/hardware-banner_.jpg)](https://github.com/PaulDeveloper73/hardware-app-pro/blob/main/assets/images/hardware-banner_.jpg)
 
 ### Project and business enquiries
 

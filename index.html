@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#061b43" />
+    <meta
+      name="description"
+      content="Manage sales, inventory, purchasing, customers and finances with one powerful hardware business management system."
+    />
+    <title>
+      Hardware Management System | Smarter Business. Greater Growth.
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem("hms-theme");
+          const systemDark =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches;
+          document.documentElement.dataset.theme =
+            saved || (systemDark ? "dark" : "light");
+        } catch (_) {
+          document.documentElement.dataset.theme = "light";
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a
+          class="brand"
+          href="#top"
+          aria-label="Hardware Management System home"
+        >
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 54 46" role="img">
+              <path
+                d="M5 21 25 4l9 7 7-5 8 8-7 6v19H13V24"
+                fill="none"
+                stroke="#ffb400"
+                stroke-width="5"
+                stroke-linejoin="round"
+              />
+              <path d="M14 24 27 14l13 10v15H14z" fill="#0878f9" />
+              <path d="m24 28 13-14 5 5-13 14-7 2z" fill="#ffb400" />
+              <path
+                d="m35 12 5-5 7 7-5 5"
+                fill="none"
+                stroke="#1591ff"
+                stroke-width="4"
+                stroke-linecap="round"
+              />
+            </svg>
+          </span>
+          <span class="brand-copy"
+            ><strong>Hardware</strong><small>Management System</small></span
+          >
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+          <a class="nav-link active" href="#top">Home</a>
+          <a class="nav-link" href="features.html">Features</a>
+          <a class="nav-link" href="pricing.html">Pricing</a>
+          <a class="nav-link" href="testimonials.html">Testimonials</a>
+          <button class="nav-link nav-faq" type="button" data-open-faq>
+            FAQs
+          </button>
+          <a class="nav-link" href="contact.html">Contact Us</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            class="theme-toggle"
+            type="button"
+            data-theme-toggle
+            aria-label="Switch to dark mode"
+            title="Switch colour theme"
+          >
+            <span data-theme-icon aria-hidden="true">☾</span>
+          </button>
+          <a href="login.html">
+            <button class="login-btn" type="button" data-open-login>
+              ♟ &nbsp; Login
+            </button>
+          </a>
+          <a href="register.html">
+            <button
+              class="btn btn-orange btn-small"
+              type="button"
+              data-open-trial
+            >
+              🚀 &nbsp; Get Started Free
+            </button>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-dot"></span> THE COMPLETE HARDWARE BUSINESS
+            PLATFORM
+          </p>
+          <h1 id="hero-title">
+            Run Your Hardware Business. <em>Not Your Paperwork.</em>
+          </h1>
+          <h2>One Platform. Complete Business Control.</h2>
+          <p class="hero-description">
+            Manage sales, inventory, purchases, suppliers, customers and
+            finances in one intelligent system.
+          </p>
+          <div class="hero-benefits">
+            <span><b>✓</b> Smart Inventory</span>
+            <span><b>✓</b> Real-time Reports</span>
+            <span><b>✓</b> Business Growth</span>
+          </div>
+          <div class="hero-actions">
+            <button class="btn btn-orange" type="button" data-open-trial>
+              Start Your Free Trial <span class="arrow">→</span>
+            </button>
+            <button class="btn btn-outline-light" type="button" data-open-demo>
+              <span class="play-icon">▶</span> Watch Demo
+            </button>
+          </div>
+        </div>
+        <div
+          class="hero-visual"
+          role="img"
+          aria-label="Hardware shop professional with the management system displayed on a computer"
+        >
+          <img
+            src="assets/hero-hardware-team.png"
+            alt="Hardware business manager and management dashboard"
+            fetchpriority="high"
+          />
+          <div class="hero-image-shade"></div>
+        </div>
+        <div class="hero-corner-glow"></div>
+      </section>
+
+      <!-- PROBLEM / SOLUTION -->
+      <section
+        class="challenge-solution section-wrap"
+        aria-label="The challenge and the solution"
+      >
+        <article class="comparison-card challenge-card">
+          <div class="comparison-content">
+            <div class="comparison-heading">
+              <span class="comparison-icon danger">!</span>
+              <h2>The Challenge</h2>
+            </div>
+            <ul class="check-list danger-list">
+              <li>Manual records lead to stockouts or overstock.</li>
+              <li>Hard to track sales, purchases and customers.</li>
+              <li>Reports are slow and unreliable.</li>
+            </ul>
+          </div>
+          <img
+            src="assets/challenge-owner.png"
+            alt="Business owner struggling with manual records"
+            loading="lazy"
+          />
+        </article>
+        <div class="comparison-arrow" aria-hidden="true">»</div>
+        <article class="comparison-card solution-card">
+          <div class="comparison-content">
+            <div class="comparison-heading">
+              <span class="comparison-icon success">✓</span>
+              <h2>The Solution</h2>
+            </div>
+            <ul class="check-list success-list">
+              <li>Real-time inventory and sales tracking.</li>
+              <li>Automated reports and insights.</li>
+              <li>Manage your business from anywhere.</li>
+            </ul>
+          </div>
+          <img
+            src="assets/solution-owner.png"
+            alt="Business owner confidently managing her business"
+            loading="lazy"
+          />
+        </article>
+      </section>
+
+      <!-- FEATURES -->
+      <section class="features-section section-wrap" id="features">
+        <div class="section-heading">
+          <span></span>
+          <h2>Powerful Features for a Growing Business</h2>
+          <span></span>
+        </div>
+        <p class="section-intro">
+          Bring everyday operations together in one place—from checkout and
+          stock control to purchasing, customer accounts and business reporting.
+        </p>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon blue">🛒</div>
+            <h3>POS &amp; Sales</h3>
+            <p>Fast checkout, barcode scanning and cashier shift control.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon orange">📦</div>
+            <h3>Inventory Control</h3>
+            <p>Live stock, multiple units, stocktaking and reorder alerts.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon purple">🤝</div>
+            <h3>Purchases &amp; Suppliers</h3>
+            <p>Purchase orders, goods received and supplier performance.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon green">👥</div>
+            <h3>Customer Management</h3>
+            <p>Credit accounts, loyalty rewards, statements and promotions.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon blue">📈</div>
+            <h3>Advanced Reports</h3>
+            <p>Profit, expenses, sales trends and AI-powered insights.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon blue">▥</div>
+            <h3>Multi-Branch Support</h3>
+            <p>Manage multiple stores, warehouses and stock transfers.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon orange">🧾</div>
+            <h3>Quotations &amp; Invoicing</h3>
+            <p>Professional quotes, invoices, delivery notes and receipts.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon blue">💳</div>
+            <h3>Credit &amp; Finance</h3>
+            <p>Customer debts, partial payments and expense tracking.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon blue">🔒</div>
+            <h3>Secure &amp; Reliable</h3>
+            <p>
+              Role permissions, audit logs, backups and offline POS support.
+            </p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon efris">eFRIS</div>
+            <h3>eFRIS (URA)</h3>
+            <p>Support for compliant invoicing and business integrations.</p>
+          </article>
+        </div>
+        <div class="feature-extras">
+          <p><strong>More tools included:</strong></p>
+          <div class="tag-list">
+            <span>AI Business Assistant</span><span>Mobile Access</span
+            ><span>WhatsApp Notifications</span
+            ><span>Online Product Catalogue</span
+            ><span>Automated Reordering</span><span>Supplier Analytics</span
+            ><span>Unit Conversions</span><span>API Integrations</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="how-section section-wrap" id="how-it-works">
+        <div class="section-heading">
+          <span></span>
+          <h2>How It Works</h2>
+          <span></span>
+        </div>
+        <p class="section-intro">
+          Get your business set up, start recording everyday transactions and
+          use clearer information to guide your next decisions.
+        </p>
+        <div class="how-layout">
+          <div class="steps-grid">
+            <article class="step-card">
+              <div class="step-top"><b>1</b><span>♟</span></div>
+              <h3>Sign Up</h3>
+              <p>Create your account in minutes.</p>
+            </article>
+            <div class="step-arrow">→</div>
+            <article class="step-card">
+              <div class="step-top"><b>2</b><span>📦</span></div>
+              <h3>Add Products</h3>
+              <p>Set up your inventory.</p>
+            </article>
+            <div class="step-arrow">→</div>
+            <article class="step-card">
+              <div class="step-top"><b>3</b><span>🛒</span></div>
+              <h3>Start Selling</h3>
+              <p>Process sales with ease.</p>
+            </article>
+            <div class="step-arrow">→</div>
+            <article class="step-card">
+              <div class="step-top"><b>4</b><span>📈</span></div>
+              <h3>Grow Your Business</h3>
+              <p>Track progress and profit.</p>
+            </article>
+          </div>
+          <button
+            class="demo-preview"
+            type="button"
+            data-open-demo
+            aria-label="Watch the product demo"
+          >
+            <img
+              src="assets/hero-hardware-team.png"
+              alt="Hardware shop and warehouse preview"
+              loading="lazy"
+            />
+            <span class="demo-play">▶</span><strong>Watch Our Demo</strong>
+          </button>
+        </div>
+      </section>
+
+      <!-- PRICING -->
+      <section class="pricing-section" id="pricing">
+        <div class="pricing-bg-shape shape-left"></div>
+        <div class="pricing-bg-shape shape-right"></div>
+        <div class="section-wrap pricing-inner">
+          <div class="pricing-heading">
+            <h2>Simple Plans. Powerful Business Management.</h2>
+            <p>
+              Choose the perfect plan to manage your hardware business, control
+              stock and grow your profits.
+            </p>
+            <div
+              class="billing-switch"
+              role="group"
+              aria-label="Choose billing period"
+            >
+              <button
+                class="billing-option active"
+                type="button"
+                data-billing="monthly"
+                aria-pressed="true"
+              >
+                Monthly
+              </button>
+              <button
+                class="billing-option"
+                type="button"
+                data-billing="annual"
+                aria-pressed="false"
+              >
+                Annual <small>Save 20%</small>
+              </button>
+            </div>
+          </div>
+          <div class="pricing-grid">
+            <article class="price-card">
+              <h3>Starter</h3>
+              <p class="plan-subtitle">For small hardware shops.</p>
+              <div class="price">
+                <strong data-monthly="99,000" data-annual="950,400"
+                  >UGX 99,000</strong
+                ><span>/ <span class="period-label">month</span></span>
+              </div>
+              <ul class="plan-features">
+                <li>POS &amp; Sales</li>
+                <li>Inventory Management</li>
+                <li>Customers &amp; Suppliers</li>
+                <li>Basic Reports</li>
+                <li>Stock Alerts</li>
+              </ul>
+              <button
+                class="btn btn-price-outline"
+                type="button"
+                data-plan="Starter"
+              >
+                Get Started
+              </button>
+            </article>
+            <article class="price-card popular">
+              <div class="popular-ribbon">Most Popular</div>
+              <h3>Professional</h3>
+              <p class="plan-subtitle">For growing businesses.</p>
+              <div class="price">
+                <strong data-monthly="199,000" data-annual="1,910,400"
+                  >UGX 199,000</strong
+                ><span>/ <span class="period-label">month</span></span>
+              </div>
+              <ul class="plan-features">
+                <li>Everything in Starter</li>
+                <li>Barcode Scanning</li>
+                <li>Quotations &amp; Invoicing</li>
+                <li>Credit Sales Tracking</li>
+                <li>Advanced Reports</li>
+              </ul>
+              <button
+                class="btn btn-blue"
+                type="button"
+                data-plan="Professional"
+              >
+                Choose Professional
+              </button>
+            </article>
+            <article class="price-card">
+              <h3>Business</h3>
+              <p class="plan-subtitle">For established businesses.</p>
+              <div class="price">
+                <strong data-monthly="299,000" data-annual="2,870,400"
+                  >UGX 299,000</strong
+                ><span>/ <span class="period-label">month</span></span>
+              </div>
+              <ul class="plan-features">
+                <li>Everything in Professional</li>
+                <li>Multi-Branch Management</li>
+                <li>Warehouse Transfers</li>
+                <li>Staff Activity Tracking</li>
+                <li>Business Analytics</li>
+              </ul>
+              <button
+                class="btn btn-price-outline"
+                type="button"
+                data-plan="Business"
+              >
+                Choose Business
+              </button>
+            </article>
+            <article class="price-card enterprise-card">
+              <h3>Enterprise</h3>
+              <p class="plan-subtitle">Tailored for large operations.</p>
+              <div class="price custom-price">
+                <strong>Custom Pricing</strong>
+              </div>
+              <ul class="plan-features">
+                <li>Everything in Business</li>
+                <li>Dedicated Support</li>
+                <li>Custom Integrations</li>
+                <li>API Access</li>
+                <li>Priority Support</li>
+              </ul>
+              <button
+                class="btn btn-orange"
+                type="button"
+                data-plan="Enterprise"
+              >
+                Contact Sales
+              </button>
+            </article>
+          </div>
+          <p class="pricing-note">
+            Annual plans are billed yearly. Prices and feature limits can be
+            adjusted to your final subscription model.
+          </p>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS / TRUST -->
+      <section class="proof-section section-wrap" id="testimonials">
+        <article class="testimonial-panel">
+          <h2>Designed for Hardware Business Workflows</h2>
+          <div class="testimonial-content">
+            <span class="testimonial-avatar" aria-hidden="true">HMS</span>
+            <div>
+              <blockquote>
+                Bring sales, inventory, purchasing, supplier records and
+                customer accounts into a more organised business workflow.
+              </blockquote>
+              <strong>Hardware Management System</strong>
+              <small>Product purpose and intended business use</small>
+            </div>
+          </div>
+        </article>
+        <article class="why-panel">
+          <h2>Why Choose Us?</h2>
+          <ul class="why-list">
+            <li>Easy to Use &amp; Setup</li>
+            <li>Secure &amp; Reliable</li>
+            <li>Local Support in Uganda</li>
+            <li>Affordable Pricing</li>
+            <li>eFRIS Integration</li>
+            <li>Continuous Updates</li>
+          </ul>
+        </article>
+        <aside class="join-panel">
+          <div class="trophy">🏆</div>
+          <h3>Ready to manage your hardware business smarter?</h3>
+          <button class="btn btn-orange" type="button" data-open-trial>
+            Request a Discussion <span>→</span>
+          </button>
+        </aside>
+      </section>
+
+      <!-- CTA STRIP -->
+      <section class="final-cta section-wrap">
+        <div>
+          <span class="rocket">🚀</span>
+          <div>
+            <h2>Ready to Take Control of Your Business?</h2>
+            <p>
+              Make smarter decisions, serve customers faster and grow with
+              confidence.
+            </p>
+          </div>
+        </div>
+        <button class="btn btn-orange" type="button" data-open-trial>
+          Get Started Free <span>→</span>
+        </button>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-main section-wrap">
+        <div class="footer-brand-col">
+          <a
+            class="brand footer-brand"
+            href="#top"
+            aria-label="Hardware Management System home"
+          >
+            <span class="brand-mark"
+              ><svg viewBox="0 0 54 46" aria-hidden="true">
+                <path
+                  d="M5 21 25 4l9 7 7-5 8 8-7 6v19H13V24"
+                  fill="none"
+                  stroke="#ffb400"
+                  stroke-width="5"
+                  stroke-linejoin="round"
+                />
+                <path d="M14 24 27 14l13 10v15H14z" fill="#0878f9" />
+                <path d="m24 28 13-14 5 5-13 14-7 2z" fill="#ffb400" /></svg
+            ></span>
+            <span class="brand-copy"
+              ><strong>Hardware</strong><small>Management System</small></span
+            >
+          </a>
+          <p>
+            Built with purpose. Developed with precision. Designed for
+            real-world hardware business operations.
+          </p>
+          <p class="developer-credit">
+            Project by <strong>Kisakye Paul — Software Developer</strong>
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <a href="#top">Home</a><a href="#features">Features</a
+          ><a href="#pricing">Pricing</a
+          ><a href="#how-it-works">How It Works</a>
+        </div>
+        <div class="footer-col">
+          <h3>Project Resources</h3>
+          <button type="button" data-open-faq>FAQs</button>
+          <a
+            href="https://github.com/PaulDeveloper73/hardware-app-pro/blob/main/assets/images/hardware-banner_.jpg"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Dashboard Preview</a
+          >
+          <a
+            href="https://github.com/PaulDeveloper73/hardware-app-pro"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub Repository</a
+          >
+        </div>
+        <div class="footer-col contact-col">
+          <h3>Project &amp; Business Enquiries</h3>
+          <p class="footer-contact-intro">
+            Software development contracts, partnerships, custom applications,
+            system modernization and technical collaboration.
+          </p>
+          <a href="mailto:kisakyepaul73@gmail.com"
+            >✉ &nbsp;kisakyepaul73@gmail.com</a
+          >
+          <a
+            href="https://wa.me/256774185964"
+            target="_blank"
+            rel="noopener noreferrer"
+            >WhatsApp: +256 774 185 964</a
+          >
+        </div>
+        <div class="footer-col social-col">
+          <h3>Connect</h3>
+          <div class="social-links">
+            <a
+              href="https://github.com/pauldeveloper73"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Kisakye Paul on GitHub"
+              title="GitHub"
+              >GH</a
+            >
+            <a
+              href="https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Kisakye Paul's portfolio"
+              title="Portfolio"
+              >P</a
+            >
+            <a
+              href="https://wa.me/256774185964"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Contact Kisakye Paul on WhatsApp"
+              title="WhatsApp"
+              >WA</a
+            >
+            <a
+              href="mailto:kisakyepaul73@gmail.com"
+              aria-label="Email Kisakye Paul"
+              title="Email"
+              >@</a
+            >
+          </div>
+          <a
+            href="https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >View Developer Portfolio</a
+          >
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="section-wrap">
+          <span
+            >© <span id="current-year">2026</span> Kisakye Paul. All rights
+            reserved.</span
+          >
+          <div>
+            <a href="./terms-of-service.html" data-open-terms
+              >Terms of Service</a
+            ><i>|</i
+            ><a href="./privacy-policy.html" data-open-privacy
+              >Privacy Policy</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- MODAL: SIGN UP / PLAN -->
+    <div class="modal-backdrop" id="action-modal" aria-hidden="true">
+      <div
+        class="modal-card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="action-modal-title"
+      >
+        <button
+          class="modal-close"
+          type="button"
+          aria-label="Close dialog"
+          data-close-modal
+        >
+          ×
+        </button>
+        <div class="modal-logo">⌂</div>
+        <p class="modal-kicker">HARDWARE MANAGEMENT SYSTEM</p>
+        <h2 id="action-modal-title">Start managing smarter.</h2>
+        <p class="modal-intro" id="action-modal-intro">
+          Tell us a little about your business and our team will help you get
+          started.
+        </p>
+        <form id="lead-form">
+          <label
+            >Business name<input
+              name="business"
+              type="text"
+              placeholder="Your business name"
+              required
+          /></label>
+          <div class="form-row">
+            <label
+              >Your name<input
+                name="name"
+                type="text"
+                placeholder="Full name"
+                required /></label
+            ><label
+              >Phone number<input
+                name="phone"
+                type="tel"
+                placeholder="+256 ..."
+                required
+            /></label>
+          </div>
+          <label
+            >Email address<input
+              name="email"
+              type="email"
+              placeholder="you@company.com"
+              required
+          /></label>
+          <label
+            >Interested plan<select name="plan" id="lead-plan">
+              <option>Starter</option>
+              <option selected>Professional</option>
+              <option>Business</option>
+              <option>Enterprise</option>
+            </select></label
+          >
+          <button class="btn btn-orange form-submit" type="submit">
+            Request a Free Trial <span>→</span>
+          </button>
+          <p class="form-disclaimer">
+            This demo form does not submit to a server. Connect it to your CRM
+            or email endpoint before launch.
+          </p>
+        </form>
+        <div class="form-success" id="form-success" hidden>
+          <span>✓</span>
+          <h3>Thanks for your interest!</h3>
+          <p>
+            Your request has been validated in this demo. Connect the form to
+            your backend to receive real enquiries.
+          </p>
+          <button class="btn btn-blue" type="button" data-close-modal>
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL: DEMO / FAQ / LOGIN / POLICIES -->
+    <div class="modal-backdrop" id="info-modal" aria-hidden="true">
+      <div
+        class="modal-card info-modal-card"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="info-modal-title"
+      >
+        <button
+          class="modal-close"
+          type="button"
+          aria-label="Close dialog"
+          data-close-info
+        >
+          ×
+        </button>
+        <p class="modal-kicker">HARDWARE MANAGEMENT SYSTEM</p>
+        <h2 id="info-modal-title">Explore the platform</h2>
+        <div id="info-modal-content"></div>
+      </div>
+    </div>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
